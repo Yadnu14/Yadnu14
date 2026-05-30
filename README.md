@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **kulkarni.yadnesh2006@gmail.com**
 
-- ⚡ Fun fact **I debug servers at midnight with RGB keyboard lighting **
+- ⚡ Fun fact I debug servers at midnight with RGB keyboard lighting
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
