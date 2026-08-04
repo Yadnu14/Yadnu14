@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Yadnesh Kulkarni</h1>
-<h3 align="center">DevOps & Cloud Engineer | B.E. IT Student | Building in Public</h3>
+<h3 align="center">Cloud & DevOps Enthusiast | B.E. IT Student | Building in Public</h3>
 
 - 🔭 Currently working on **Deploying projects on AWS EC2 and learning Terraform**
 
